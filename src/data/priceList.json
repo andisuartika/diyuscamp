@@ -1,0 +1,93 @@
+{
+  "note": "Diambil dari poster harga Mai Camping Bali. img masih kosong, isi nanti setelah foto produk tersedia.",
+  "categories": [
+    {
+      "id": "tenda",
+      "label": "Tenda",
+      "items": [
+        { "id": "tenda-kap1-2", "name": "Tenda Kap 1 - 2 Orang", "spec": "Single Layer", "price": 25000, "img": "" },
+        { "id": "tenda-kap2", "name": "Tenda Kap 2 Orang", "spec": "Double Layer", "price": 30000, "img": "" },
+        { "id": "tenda-kap3-4", "name": "Tenda Kap 3 - 4 Orang", "spec": "Double Layer", "price": 35000, "img": "" },
+        { "id": "tenda-kap4-5", "name": "Tenda Kap 4 - 5 Orang", "spec": "Double Layer", "price": 45000, "img": "", "badge": "Baru" }
+      ]
+    },
+    {
+      "id": "tidur",
+      "label": "Perlengkapan Tidur",
+      "items": [
+        { "id": "sleeping-bag", "name": "Sleeping Bag", "spec": "Polar Bulu", "price": 15000, "img": "" },
+        { "id": "matras", "name": "Matras", "spec": "Size 200 x 60 cm", "price": 7000, "img": "" },
+        { "id": "matras-besar", "name": "Matras Besar", "spec": "Size 200 x 130 cm", "price": 10000, "img": "" },
+        { "id": "matras-aluminium", "name": "Matras Aluminium", "spec": "Size 200 x 130 cm", "price": 20000, "img": "" }
+      ]
+    },
+    {
+      "id": "masak",
+      "label": "Masak Lapangan",
+      "items": [
+        { "id": "lampu-tenda", "name": "Lampu Tenda", "spec": "Belum Baterai", "price": 5000, "img": "" },
+        { "id": "kompor-mini", "name": "Kompor Mini", "spec": "Bulat / Kotak", "price": 15000, "img": "" },
+        { "id": "nesting", "name": "Nesting", "spec": "Alat Masak", "price": 15000, "img": "" },
+        { "id": "gas-mini", "name": "Gas Mini", "spec": "300 Gram", "price": 25000, "img": "" },
+        { "id": "pan-grill", "name": "Pan Grill", "spec": "Kotak / Bulat", "price": 15000, "img": "" },
+        { "id": "kompor-portable", "name": "Kompor Portable", "spec": "Portable", "price": 15000, "img": "" },
+        { "id": "teko", "name": "Teko", "spec": "", "price": 15000, "img": "" },
+        { "id": "gelas", "name": "Gelas", "spec": "", "price": 10000, "img": "" },
+        { "id": "torch", "name": "Torch", "spec": "", "price": 15000, "img": "" }
+      ]
+    },
+    {
+      "id": "duduk-meja",
+      "label": "Kursi, Meja & Terpal",
+      "items": [
+        { "id": "kursi-lipat", "name": "Kursi Lipat", "spec": "Max 100 kg", "price": 15000, "img": "" },
+        { "id": "meja-lipat", "name": "Meja Lipat", "spec": "60 x 40 cm", "price": 15000, "img": "" },
+        { "id": "kursi-mini", "name": "Kursi Mini", "spec": "Max 90 Kg", "price": 10000, "img": "" },
+        { "id": "flysheet", "name": "Flysheet", "spec": "Size 300 x 400 cm", "price": 15000, "img": "" },
+        { "id": "terpal", "name": "Terpal", "spec": "Size 300 x 400 cm", "price": 20000, "img": "" },
+        { "id": "tikar-piknik", "name": "Tikar Piknik", "spec": "Size 200 x 130 cm", "price": 20000, "img": "" }
+      ]
+    },
+    {
+      "id": "aksesoris",
+      "label": "Aksesoris",
+      "items": [
+        { "id": "hammock", "name": "Hammock", "spec": "Max 100 kg", "price": 15000, "img": "" },
+        { "id": "power-bank", "name": "Power Bank", "spec": "MAH 10.000", "price": 15000, "img": "" },
+        { "id": "topi-rimba", "name": "Topi Rimba", "spec": "", "price": 10000, "img": "" },
+        { "id": "topi-kupluk", "name": "Topi Kupluk", "spec": "", "price": 10000, "img": "" },
+        { "id": "tripod", "name": "Tripod", "spec": "", "price": 20000, "img": "" },
+        { "id": "stand-api-unggun", "name": "Stand Api Unggun", "spec": "", "price": 25000, "img": "" },
+        { "id": "cooler-box", "name": "Cooler Box", "spec": "", "price": 35000, "img": "" }
+      ]
+    },
+    {
+      "id": "paket-hemat",
+      "label": "Paket Hemat",
+      "items": [
+        { "id": "hemat-1", "name": "Hemat 1", "spec": "Tenda kap 2, Matras 2, Lampu tenda 1", "price": 40000, "img": "" },
+        { "id": "hemat-2", "name": "Hemat 2", "spec": "Tenda kap 3-4, Matras 4, Lampu tenda 1", "price": 65000, "img": "" },
+        { "id": "hemat-3", "name": "Hemat 3", "spec": "Tenda kap 3-4, Matras 4, Lampu tenda 1", "price": 75000, "img": "" },
+        { "id": "hemat-4", "name": "Hemat 4", "spec": "Tenda kap 3-4, Matras 4, Lampu 1, Flysheet 1", "price": 85000, "img": "" }
+      ]
+    },
+    {
+      "id": "mendaki",
+      "label": "Perlengkapan Mendaki",
+      "items": [
+        { "id": "sepatu", "name": "Sepatu", "spec": "Size 38 - 43", "price": 30000, "img": "" },
+        { "id": "head-lamp", "name": "Head Lamp", "spec": "Cas dan Baterai", "price": 10000, "img": "" },
+        { "id": "trekking-pole", "name": "Trekking Pole", "spec": "", "price": 15000, "img": "" },
+        { "id": "sarung-tangan", "name": "Sarung Tangan", "spec": "", "price": 10000, "img": "" },
+        { "id": "carrier-45l", "name": "Carrier 45L", "spec": "45L", "price": 30000, "img": "" },
+        { "id": "carrier-60l", "name": "Carrier 60L", "spec": "60L", "price": 40000, "img": "" },
+        { "id": "carrier-70l", "name": "Carrier 70L", "spec": "70L", "price": 50000, "img": "" },
+        { "id": "rain-cover", "name": "Rain Cover", "spec": "", "price": 10000, "img": "" },
+        { "id": "daypack", "name": "Daypack", "spec": "15L - 25L", "price": 25000, "img": "" },
+        { "id": "hydropack", "name": "Hydropack", "spec": "4L - 8L", "price": 20000, "img": "" },
+        { "id": "jaket", "name": "Jaket", "spec": "Size S - XL", "price": 20000, "img": "" },
+        { "id": "jas-hujan", "name": "Jas Hujan", "spec": "", "price": 15000, "img": "" }
+      ]
+    }
+  ]
+}

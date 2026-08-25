@@ -99,7 +99,7 @@ function Hero() {
           <div className="hero-photo-tag">
             <span className="hole"></span>
             <strong>Tenda Dome 4P</strong>
-            <span>Sewa mulai Rp40.000/hari</span>
+            <span>Sewa mulai Rp25.000/hari</span>
           </div>
         </div>
       </div>
